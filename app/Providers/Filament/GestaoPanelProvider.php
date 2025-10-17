@@ -34,10 +34,16 @@ class GestaoPanelProvider extends PanelProvider
             ->discoverResources(in: app_path('Filament/Resources'), for: 'App\Filament\Resources')
             ->discoverPages(in: app_path('Filament/Pages'), for: 'App\Filament\Pages')
             ->pages([
+                \App\Filament\Pages\KanbanBoard::class,
                 Dashboard::class,
             ])
             ->discoverWidgets(in: app_path('Filament/Widgets'), for: 'App\Filament\Widgets')
             ->widgets([
+                \App\Filament\Widgets\DemandsStatsWidget::class,
+                \App\Filament\Widgets\DemandsByStageChart::class,
+                \App\Filament\Widgets\DemandsByTeamChart::class,
+                \App\Filament\Widgets\RecentDemandsWidget::class,
+                \App\Filament\Widgets\RecentInteractionsWidget::class,
                 AccountWidget::class,
                 FilamentInfoWidget::class,
             ])
