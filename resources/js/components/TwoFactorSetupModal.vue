@@ -15,7 +15,7 @@ import {
     PinInputSlot,
 } from '@/components/ui/pin-input';
 import { useTwoFactorAuth } from '@/composables/useTwoFactorAuth';
-import { confirm } from '@/routes/two-factor';
+// import { confirm } from '@/routes/two-factor';
 import { Form } from '@inertiajs/vue3';
 import { useClipboard } from '@vueuse/core';
 import { Check, Copy, Loader2, ScanLine } from 'lucide-vue-next';
@@ -230,13 +230,14 @@ watch(
                 </template>
 
                 <template v-else>
-                    <Form
+                    <!-- Two-factor authentication disabled -->
+                    <!-- <Form
                         v-bind="confirm.form()"
                         reset-on-error
                         @finish="code = []"
                         @success="isOpen = false"
                         v-slot="{ errors, processing }"
-                    >
+                    > -->
                         <input type="hidden" name="code" :value="codeValue" />
                         <div
                             ref="pinInputContainerRef"
@@ -291,7 +292,7 @@ watch(
                                 </Button>
                             </div>
                         </div>
-                    </Form>
+                    <!-- </Form> -->
                 </template>
             </div>
         </DialogContent>

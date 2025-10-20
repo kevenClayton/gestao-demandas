@@ -3,7 +3,7 @@ import EmailVerificationNotificationController from '@/actions/App/Http/Controll
 import TextLink from '@/components/TextLink.vue';
 import { Button } from '@/components/ui/button';
 import AuthLayout from '@/layouts/AuthLayout.vue';
-import { logout } from '@/routes';
+// Routes will be available globally via Ziggy
 import { Form, Head } from '@inertiajs/vue3';
 import { LoaderCircle } from 'lucide-vue-next';
 
@@ -38,7 +38,7 @@ defineProps<{
             </Button>
 
             <TextLink
-                :href="logout()"
+                :href="route('logout')"
                 as="button"
                 class="mx-auto block text-sm"
             >
