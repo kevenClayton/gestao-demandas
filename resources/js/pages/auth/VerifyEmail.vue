@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import AuthLayout from '@/layouts/AuthLayout.vue';
 // Routes will be available globally via Ziggy
 import { Form, Head } from '@inertiajs/vue3';
+import { route } from 'ziggy-js';
 import { LoaderCircle } from 'lucide-vue-next';
 
 defineProps<{

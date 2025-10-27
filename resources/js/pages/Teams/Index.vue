@@ -103,6 +103,7 @@ import Button from '@/components/ui/Button.vue'
 import Badge from '@/components/ui/Badge.vue'
 import Card from '@/components/ui/Card.vue'
 import CardContent from '@/components/ui/CardContent.vue'
+import { route } from 'ziggy-js'
 
 interface Props {
   teams: Array<any>

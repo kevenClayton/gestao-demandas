@@ -34,6 +34,7 @@ import { toUrl, urlIsActive } from '@/lib/utils';
 // Routes will be available globally via Ziggy
 import type { BreadcrumbItem, NavItem } from '@/types';
 import { InertiaLinkProps, Link, usePage } from '@inertiajs/vue3';
+import { route } from 'ziggy-js';
 import { BookOpen, Folder, LayoutGrid, Menu, Search } from 'lucide-vue-next';
 import { computed } from 'vue';
 

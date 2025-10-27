@@ -10,6 +10,7 @@ import {
 import { edit } from '@/routes/profile';
 import type { User } from '@/types';
 import { Link, router } from '@inertiajs/vue3';
+import { route } from 'ziggy-js';
 import { LogOut, Settings } from 'lucide-vue-next';
 
 interface Props {

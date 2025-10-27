@@ -14,6 +14,7 @@ import {
 // Routes will be available globally via Ziggy
 import { type NavItem } from '@/types';
 import { Link } from '@inertiajs/vue3';
+import { route } from 'ziggy-js';
 import { BookOpen, Folder, LayoutGrid } from 'lucide-vue-next';
 import AppLogo from './AppLogo.vue';
 

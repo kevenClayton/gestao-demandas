@@ -1,6 +1,7 @@
 <script setup lang="ts">
 // Routes will be available globally via Ziggy
 import { Head, Link } from '@inertiajs/vue3';
+import { route } from 'ziggy-js';
 </script>
 
 <template>

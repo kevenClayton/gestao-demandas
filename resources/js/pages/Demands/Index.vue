@@ -215,6 +215,7 @@
 <script setup lang="ts">
 import { ref, reactive } from 'vue'
 import { router, Link } from '@inertiajs/vue3'
+import { route } from 'ziggy-js'
 import AppLayout from '@/layouts/AppLayout.vue'
 import Button from '@/components/ui/Button.vue'
 import Badge from '@/components/ui/Badge.vue'

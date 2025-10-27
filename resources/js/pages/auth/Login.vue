@@ -10,6 +10,7 @@ import AuthBase from '@/layouts/AuthLayout.vue';
 import { store } from '@/routes/login';
 import { request } from '@/routes/password';
 import { Form, Head } from '@inertiajs/vue3';
+import { route } from 'ziggy-js';
 import { LoaderCircle } from 'lucide-vue-next';
 
 defineProps<{
